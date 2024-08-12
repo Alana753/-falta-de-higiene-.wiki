@@ -1,0 +1,2 @@
+vamos falar sobre a falta de higiene que existe em alguns lugares de cabo verde como por exemplo , os banheiros públicos da praça , e para dar um solução, eu e minha dupla resolvemos criar um aplicativo que lá a população de Cabo Verde pode entrar e fazer as denuncia , essas denuncia ira cair direto no computador da vigilância sanitária e do prefeito , lá eles irão mandar uma pessoa para resolver o problema.
+
